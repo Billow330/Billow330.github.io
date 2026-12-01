@@ -1,304 +1,453 @@
 <!DOCTYPE html>
-<html lang="en-US">
-  <head>
-    <title>Fantao Gao | Tsinghua University</title>
+<html lang="en">
+<!-- Layout adapted from https://github.com/luost26/academic-homepage (MIT License) -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Fantao Gao | Tsinghua University</title>
+  <meta name="author" content="Fantao Gao">
+  <meta name="description" content="Fantao Gao is a master's student at the School of Integrated Circuits, Tsinghua University, working on SOT-MRAM compute-in-memory, hardware for LLM inference, and AI for EDA.">
+  <meta name="keywords" content="Fantao Gao, 高凡涛, Tsinghua University, compute-in-memory, SOT-MRAM, LLM inference, AI for EDA">
+  <link rel="canonical" href="https://billow330.github.io/">
+  <link rel="icon" href="./images/favicon.png" type="image/png">
 
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Fantao Gao is a master's student at the School of Integrated Circuits, Tsinghua University, working on SOT-MRAM compute-in-memory, hardware for LLM inference, and AI for EDA.">
-    <meta name="keywords" content="Fantao Gao, 高凡涛, Tsinghua University, compute-in-memory, SOT-MRAM, LLM inference, AI for EDA">
-    <link rel="canonical" href="https://billow330.github.io/"/>
-    <link rel="icon" href="./images/favicon.png" type="image/png" />
+  <link rel="stylesheet" href="./assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="./assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="./assets/vendor/academicons/css/academicons.min.css">
+  <link rel="stylesheet" href="./assets/css/fonts.css">
+  <link rel="stylesheet" href="./assets/css/global.css">
+  <link rel="stylesheet" href="./assets/css/site.css">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
 
-    <link rel="stylesheet" href="./assets/vendor/academicons/css/academicons.min.css">
-    <link rel="stylesheet" href="./assets/vendor/fontawesome/css/all.min.css">
-    <link rel="stylesheet" href="./assets/css/font.css">
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <link rel="stylesheet" href="./assets/css/publications.css">
-    <link rel="stylesheet" href="./assets/css/custom.css">
-  </head>
-  <body>
-    <div class="wrapper">
-      <header>
-        <a class="image avatar"><img src="./images/profile.jpg" alt="Photo of Fantao Gao" /></a>
+<nav class="navbar navbar-expand-md navbar-light fixed-top shadow-sm">
+  <div class="container-lg">
+    <a class="navbar-brand" href="#about"><strong>Fantao Gao</strong></a>
+    <button class="navbar-toggler" style="font-size: 1em; padding: 0.5em;" type="button" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+      <i class="fas fa-bars"></i> Menu
+    </button>
+    <div class="collapse navbar-collapse" id="navbarResponsive">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#news">News</a></li>
+        <li class="nav-item"><a class="nav-link" href="#publications">Publications</a></li>
+        <li class="nav-item"><a class="nav-link" href="#patents">Patents</a></li>
+        <li class="nav-item"><a class="nav-link" href="#honors">Honors</a></li>
+        <li class="nav-item"><a class="nav-link" href="./cv.pdf" target="_blank" rel="noopener">CV</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
 
-        <h1>Fantao Gao</h1>
-        <p class="zh-name">高凡涛</p>
+<main class="flex-grow-1 flex-shrink-0 container-lg">
+<div class="row">
 
-        <position>M.Eng. Student</position>
-        <br>
-        <a href="https://www.sic.tsinghua.edu.cn/" rel="noopener"><autocolor>School of Integrated Circuits<br>Tsinghua University</autocolor></a>
-        <br>
-        <email>gft24 (at) mails.tsinghua.edu.cn</email>
-        <br>
-        <br>
-        <div class="social-icons">
-          <a href="mailto:gft24@mails.tsinghua.edu.cn" title="Email"><i class="fas fa-envelope"></i></a>
-          <a href="./cv.pdf" title="CV"><i class="ai ai-cv"></i></a>
-          <a href="https://ieeexplore.ieee.org/author/37090026219" title="IEEE Xplore"><i class="ai ai-ieee"></i></a>
-          <a href="https://orcid.org/0009-0002-1495-2320" title="ORCID"><i class="ai ai-orcid"></i></a>
-          <a href="https://nanlabthu.com/" title="Nan Lab, Tsinghua University"><i class="fas fa-flask"></i></a>
+  <!-- ============================================================ profile -->
+  <div class="col-lg-3 col-md-4">
+    <div class="row sticky-top" style="top: 84px; z-index: 1;">
+      <div class="col">
+        <div class="card border-0 shadow-sm bg-white mt-3">
+          <div class="card-body px-4 pt-4 pb-3 text-center">
+            <div class="profile-photo-wrap mb-3">
+              <img src="./images/profile.jpg" class="img-fluid profile-photo" alt="Photo of Fantao Gao">
+            </div>
+            <div class="profile-name">Fantao Gao</div>
+            <div class="profile-zh mb-2">高凡涛</div>
+            <div class="small">
+              M.Eng. Student<br>
+              <a class="text-body" href="https://www.sic.tsinghua.edu.cn/" target="_blank" rel="noopener">School of Integrated Circuits</a><br>
+              <img src="./assets/images/logos/tsinghua.png" class="inline-logo" alt=""><a class="text-body" href="https://www.tsinghua.edu.cn/en/" target="_blank" rel="noopener">Tsinghua University</a>
+            </div>
+            <div class="small mt-2">
+              <a class="email-text" href="mailto:gft24@mails.tsinghua.edu.cn"><span class="no-break">gft24(at)</span><wbr><span class="no-break">mails.tsinghua.edu.cn</span></a>
+            </div>
+            <div class="profile-links mt-2">
+              <a href="mailto:gft24@mails.tsinghua.edu.cn" title="Email"><i class="fas fa-envelope"></i></a>
+              <a href="./cv.pdf" target="_blank" rel="noopener" title="CV"><i class="ai ai-cv"></i></a>
+              <a href="https://ieeexplore.ieee.org/author/37090026219" target="_blank" rel="noopener" title="IEEE Xplore"><i class="ai ai-ieee"></i></a>
+              <a href="https://orcid.org/0009-0002-1495-2320" target="_blank" rel="noopener" title="ORCID"><i class="ai ai-orcid"></i></a>
+              <a href="https://nanlabthu.com/" target="_blank" rel="noopener" title="Nan Lab, Tsinghua University"><i class="fas fa-flask"></i></a>
+            </div>
+            <div class="mt-3">
+              <span class="badge badge-pill badge-apply">Applying for Ph.D. &middot; Fall 2027</span>
+            </div>
+          </div>
         </div>
-        <span class="pill">Applying for Ph.D. &middot; Fall 2027</span>
-        <br>
-      </header>
-      <section>
-
-<h2 id="about-me">About Me</h2>
-
-<p>I am a master's student at the <a href="https://www.sic.tsinghua.edu.cn/">School of Integrated Circuits</a>, <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>, advised by <a href="https://nanlabthu.com/">Prof. Tianxiang Nan</a>. I work across the hardware stack for efficient AI, from SOT-MRAM device modeling and compute-in-memory (CIM) circuits to architecture and design automation for large-language-model (LLM) inference.</p>
-
-<p>From March to September 2026, I was an AI EDA intern on the VLSI Physical Design team at <a href="https://www.nvidia.com/">NVIDIA</a>, building LLM agents for physical-design flows and graph neural networks for fast IR-drop prediction. I received my B.Eng. from <a href="https://www.csu.edu.cn/">Central South University</a> in 2024, where I worked on gear-transmission modeling and robotics.</p>
-
-<p><strong>I am applying to Ph.D. programs for Fall 2027.</strong></p>
-
-<h2 id="research-interests">Research Interests</h2>
-
-<ul>
-  <li><strong>Compute-in-memory:</strong> SOT-MRAM devices, circuits and macros; device&ndash;circuit co-optimization</li>
-  <li><strong>Hardware for LLM inference:</strong> mixed-precision ADCs, KV-cache acceleration, CIM mapping</li>
-  <li><strong>AI for EDA:</strong> LLM agents for chip-design flows; graph neural networks for physical design</li>
-</ul>
-
-<h2 id="news">News</h2>
-
-<ul>
-  <li><strong>[Nov 2026]</strong> Submitted a first-author paper to DAC 2027.</li>
-  <li><strong>[Sep 2026]</strong> Two papers accepted to <a href="https://www.aspdac.com/aspdac2027/">ASP-DAC 2027</a> (acceptance rate 29.5%). I will present both in Tokyo in January 2027.</li>
-  <li><strong>[Sep 2026]</strong> Our <a href="https://doi.org/10.1109/AICAS69579.2026.11761794">AICAS 2026 paper</a> on an OFA-p-SOT-MRAM CIM macro for LLM KV-cache compression is out.</li>
-  <li><strong>[May 2026]</strong> Our ESSERC 2026 paper on field-free spin-orbit-torque switching with controllable polarity was accepted for oral presentation.</li>
-  <li><strong>[Mar 2026]</strong> Started an AI EDA internship at NVIDIA (VLSI Physical Design).</li>
-  <li><strong>[Dec 2025]</strong> Received the Tsinghua University Comprehensive Excellence Scholarship (First Class).</li>
-</ul>
-
-<h2 id="publications" class="publications-heading">Publications</h2>
-
-<div class="publications">
-<p class="pub-note">&dagger; equal contribution &nbsp;&middot;&nbsp; One more first-author manuscript is under double-blind review at DAC 2027.</p>
-
-<h3 class="pub-group">First-Author Papers</h3>
-<ol class="bibliography">
-
-<li>
-<div class="pub-row">
-  <div class="col-sm-3 abbr">
-    <img src="./images/teasers/aspdac27_cooptimization.png" class="teaser img-fluid z-depth-1" alt="Resistivity and spin-orbit-torque efficiency of Pt-Au alloys versus thickness and composition" loading="lazy" />
-    <abbr class="badge">ASP-DAC</abbr>
-  </div>
-  <div class="col-sm-9">
-    <div class="title">Device-Circuit Co-Optimization of SOT-MRAM with Accurate PPA Evaluation for Edge AI Training</div>
-    <div class="author"><strong>Fantao Gao&dagger;</strong>, Cancheng Xiao&dagger;, Kaiqi Wang, Tianle Sui, Ziwei Han, Bingqian Song, Jiahao Zhao, Jianshi Tang, Tianxiang Nan</div>
-    <div class="periodical"><em>Asia and South Pacific Design Automation Conference <strong>(ASP-DAC)</strong>, 2027.</em></div>
-    <div class="desc">A shunting-aware SOT-MTJ compact model and PPA evaluators drive device&ndash;circuit co-optimization; the optimized SOT-MRAM reaches SRAM-level training throughput with 11.7&times;/18.4&times; higher efficiency than RRAM/FeFET.</div>
-    <div class="links">
-      <strong><i class="notes">Oral Presentation &middot; Acceptance Rate 29.5%</i></strong>
+      </div>
     </div>
   </div>
-</div>
-</li>
-<br />
 
-<li>
-<div class="pub-row">
-  <div class="col-sm-3 abbr">
-    <img src="./images/teasers/aicas26_ofa_sot_mram.png" class="teaser img-fluid z-depth-1" alt="Parallel XNOR write in the dual-channel-shared OFA-p-SOT-MRAM array" loading="lazy" />
-    <abbr class="badge">AICAS</abbr>
+  <div class="col-lg-9 col-md-8">
+
+    <!-- ========================================================== about -->
+    <div class="card border-0 shadow-sm bg-white mt-3 anchor" id="about">
+      <div class="card-body p-4 p-lg-5">
+        <h2 class="h3 mb-3">About Me</h2>
+        <p>I am a master's student at the <a href="https://www.sic.tsinghua.edu.cn/" target="_blank" rel="noopener">School of Integrated Circuits</a>, <a href="https://www.tsinghua.edu.cn/en/" target="_blank" rel="noopener">Tsinghua University</a>, advised by <a href="https://nanlabthu.com/" target="_blank" rel="noopener">Prof. Tianxiang Nan</a>. I work across the hardware stack for efficient AI, from SOT-MRAM device modeling and compute-in-memory (CIM) circuits to architecture and design automation for large-language-model (LLM) inference.</p>
+        <p>From March to September 2026, I was an AI EDA intern on the VLSI Physical Design team at <a href="https://www.nvidia.com/" target="_blank" rel="noopener">NVIDIA</a>, building LLM agents for physical-design flows and graph neural networks for fast IR-drop prediction. I received my B.Eng. from <a href="https://www.csu.edu.cn/" target="_blank" rel="noopener">Central South University</a> in 2024, where I worked on gear-transmission modeling and robotics.</p>
+        <p class="mb-4"><strong>I am applying to Ph.D. programs for Fall 2027.</strong></p>
+
+        <div class="section-label mb-2">Research Interests</div>
+        <ul class="list-unstyled interest-list mb-3">
+          <li><i class="fas fa-memory"></i><span><strong>Compute-in-memory:</strong> SOT-MRAM devices, circuits and macros; device&ndash;circuit co-optimization</span></li>
+          <li><i class="fas fa-microchip"></i><span><strong>Hardware for LLM inference:</strong> mixed-precision ADCs, KV-cache acceleration, CIM mapping</span></li>
+          <li><i class="fas fa-robot"></i><span><strong>AI for EDA:</strong> LLM agents for chip-design flows; graph neural networks for physical design</span></li>
+        </ul>
+        <a href="./cv.pdf" target="_blank" rel="noopener"><i class="fas fa-file-alt"></i> Curriculum Vitae (PDF)</a>
+      </div>
+    </div>
+
+    <!-- ===================================== education / experience / talks -->
+    <div class="card border-0 shadow-sm bg-white mt-3 anchor" id="education">
+      <div class="card-body p-4">
+        <div class="row">
+          <div class="col-lg-6">
+            <div class="mx-2 my-1">
+              <h6 class="font-weight-bold mb-3"><i class="fas fa-graduation-cap text-primary"></i> Education</h6>
+              <ul class="list-unstyled mb-1">
+                <li class="media mb-3">
+                  <img src="./assets/images/logos/tsinghua.png" alt="Tsinghua University" class="entry-logo">
+                  <div class="media-body">
+                    <div class="entry-title">Tsinghua University</div>
+                    <div class="small">School of Integrated Circuits</div>
+                    <div class="small d-flex">
+                      <div>M.Eng. in Electronic Information (Microelectronics)</div>
+                      <div class="when">2024 &ndash; 2027</div>
+                    </div>
+                    <div class="small text-muted">GPA 3.7/4.0 (top 25%) &middot; Advisor: Prof. Tianxiang Nan &middot; Industry co-advisor: Tao Yang (China ENFI Engineering Corp.)</div>
+                    <div class="small text-muted">Thesis: cross-layer compute-in-memory co-optimization for edge intelligence and large-model deployment in green-hydrogen production</div>
+                    <div class="small text-muted">Co-lead of a 40&nbsp;nm SOT-MRAM CIM chip tape-out</div>
+                  </div>
+                </li>
+                <li class="media mb-2">
+                  <img src="./assets/images/logos/csu.png" alt="Central South University" class="entry-logo">
+                  <div class="media-body">
+                    <div class="entry-title">Central South University</div>
+                    <div class="small">School of Mechanical and Electrical Engineering</div>
+                    <div class="small d-flex">
+                      <div>B.Eng. in Mechanical Design, Manufacturing and Automation</div>
+                      <div class="when">2020 &ndash; 2024</div>
+                    </div>
+                    <div class="small text-muted">Intelligent Manufacturing Elite Talent Program &middot; GPA 88.64/100 (top 20%)</div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="mx-2 my-1">
+              <h6 class="font-weight-bold mb-3"><i class="fas fa-briefcase text-primary"></i> Experience</h6>
+              <ul class="list-unstyled mb-3">
+                <li class="media mb-2">
+                  <img src="./assets/images/logos/nvidia.png" alt="NVIDIA" class="entry-logo">
+                  <div class="media-body">
+                    <div class="entry-title">NVIDIA</div>
+                    <div class="small d-flex">
+                      <div>AI EDA Intern, VLSI Physical Design</div>
+                      <div class="when">Mar &ndash; Sep 2026</div>
+                    </div>
+                    <div class="small text-muted">Built an LLM agent that automates a multi-stage physical-design flow end to end, and a graph-attention-network model that predicts dynamic IR drop in minutes instead of hours to days of sign-off simulation.</div>
+                  </div>
+                </li>
+              </ul>
+              <h6 class="font-weight-bold mb-3"><i class="fas fa-microphone text-primary"></i> Talks</h6>
+              <ul class="list-unstyled mb-1">
+                <li class="media mb-2">
+                  <div class="media-body small">
+                    <div class="d-flex">
+                      <div><strong>ASP-DAC 2027</strong>, Tokyo, Japan</div>
+                      <div class="when">Jan 28, 2027</div>
+                    </div>
+                    <div class="text-muted">Two oral presentations in Session 10B, &ldquo;From Reliable Cells to Smart Memory: The Circuit-Device Frontier.&rdquo;</div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================== news -->
+    <div class="my-3 bg-white shadow-sm rounded-xl anchor" id="news">
+      <h3 class="card-header-bar"><i class="fas fa-rss"></i>News</h3>
+      <div class="px-3 pb-1">
+        <div class="media py-2">
+          <div class="news-year my-1">2026</div>
+          <div class="media-body">
+            <div class="my-1 d-flex"><div>Submitted a first-author paper to DAC 2027.</div><div class="ml-auto mt-auto news-month">Nov</div></div>
+            <div class="my-1 d-flex"><div>Two papers accepted to <a href="https://www.aspdac.com/aspdac2027/" target="_blank" rel="noopener">ASP-DAC 2027</a> (acceptance rate 29.5%). I will present both in Tokyo in January 2027.</div><div class="ml-auto mt-auto news-month">Sep</div></div>
+            <div class="my-1 d-flex"><div>Our <a href="https://doi.org/10.1109/AICAS69579.2026.11761794" target="_blank" rel="noopener">AICAS 2026 paper</a> on an OFA-p-SOT-MRAM CIM macro for LLM KV-cache compression is out.</div><div class="ml-auto mt-auto news-month">Sep</div></div>
+            <div class="my-1 d-flex"><div>Our ESSERC 2026 paper on field-free spin-orbit-torque switching with controllable polarity was accepted for oral presentation.</div><div class="ml-auto mt-auto news-month">May</div></div>
+            <div class="my-1 d-flex"><div>Started an AI EDA internship at NVIDIA (VLSI Physical Design).</div><div class="ml-auto mt-auto news-month">Mar</div></div>
+          </div>
+        </div>
+        <div class="media py-2 border-top">
+          <div class="news-year my-1">2025</div>
+          <div class="media-body">
+            <div class="my-1 d-flex"><div>Received the Tsinghua University Comprehensive Excellence Scholarship (First Class).</div><div class="ml-auto mt-auto news-month">Dec</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================================================== publications -->
+    <div class="my-3 bg-white shadow-sm rounded-xl anchor" id="publications">
+      <h3 class="card-header-bar"><i class="fas fa-book"></i>Publications<span class="header-note">&dagger; equal contribution &middot; one more first-author manuscript is under double-blind review at DAC 2027</span></h3>
+
+      <div class="pub-group-label section-label">First-Author Papers</div>
+
+      <div class="row no-gutters border-bottom pub-item">
+        <div class="col-md-3 p-3">
+          <div class="pub-cover-wrap">
+            <img src="./images/teasers/aspdac27_cooptimization.png" class="pub-cover" alt="Resistivity and spin-orbit-torque efficiency of Pt-Au alloys versus thickness and composition" loading="lazy">
+            <span class="venue-tag">ASP-DAC 2027</span>
+          </div>
+        </div>
+        <div class="col-md-9 p-3 pl-md-0">
+          <div class="pub-title mb-1">Device-Circuit Co-Optimization of SOT-MRAM with Accurate PPA Evaluation for Edge AI Training</div>
+          <div class="pub-meta"><strong>Fantao Gao&dagger;</strong>, Cancheng Xiao&dagger;, Kaiqi Wang, Tianle Sui, Ziwei Han, Bingqian Song, Jiahao Zhao, Jianshi Tang, Tianxiang Nan</div>
+          <div class="pub-meta"><i>Asia and South Pacific Design Automation Conference (ASP-DAC)</i>, 2027 <span class="badge badge-pill badge-oral">Oral</span> <span class="badge badge-pill badge-rate">Acceptance rate 29.5%</span></div>
+          <div class="pub-tldr mt-1">A shunting-aware SOT-MTJ compact model and PPA evaluators drive device&ndash;circuit co-optimization; the optimized SOT-MRAM reaches SRAM-level training throughput with 11.7&times;/18.4&times; higher efficiency than RRAM/FeFET.</div>
+        </div>
+      </div>
+
+      <div class="row no-gutters border-bottom pub-item">
+        <div class="col-md-3 p-3">
+          <a class="pub-cover-wrap" href="https://doi.org/10.1109/AICAS69579.2026.11761794" target="_blank" rel="noopener">
+            <img src="./images/teasers/aicas26_ofa_sot_mram.png" class="pub-cover" alt="Parallel XNOR write in the dual-channel-shared OFA-p-SOT-MRAM array" loading="lazy">
+            <span class="venue-tag">AICAS 2026</span>
+          </a>
+        </div>
+        <div class="col-md-9 p-3 pl-md-0">
+          <div class="pub-title mb-1">Dual-channel-shared OFA-p-SOT-MRAM CIM Macro for High-throughput Binary Similarity Search in LLM KV-Cache Compression</div>
+          <div class="pub-meta"><strong>Fantao Gao&dagger;</strong>, Cancheng Xiao&dagger;, Dingsong Jiang&dagger;, Xun Tang, Jiahao Zhao, Tao Yang, Jianshi Tang, Tianxiang Nan</div>
+          <div class="pub-meta"><i>IEEE International Conference on Artificial Intelligence Circuits and Systems (AICAS)</i>, 2026 <span class="badge badge-pill badge-oral">Oral</span></div>
+          <div class="pub-tldr mt-1">Reusing the read bit line as an Oersted line enables field-free switching, so one 1-ns write pulse computes 4,096 XNORs for the Hamming-distance search in hash-based KV-cache compression.</div>
+          <div class="pub-links small mt-1"><a href="https://doi.org/10.1109/AICAS69579.2026.11761794" target="_blank" rel="noopener">[Paper]</a></div>
+        </div>
+      </div>
+
+      <div class="pub-group-label section-label">Co-Authored Papers</div>
+
+      <div class="row no-gutters border-bottom pub-item">
+        <div class="col-md-3 p-3">
+          <div class="pub-cover-wrap">
+            <img src="./images/teasers/aspdac27_clam.png" class="pub-cover" alt="Coupling-aware mapping for ACIM-digital AI accelerators" loading="lazy">
+            <span class="venue-tag">ASP-DAC 2027</span>
+          </div>
+        </div>
+        <div class="col-md-9 p-3 pl-md-0">
+          <div class="pub-title mb-1">From Isolate to Co-Deployment Risk: Coupling-Aware Mapping for ACIM-Digital AI Accelerator</div>
+          <div class="pub-meta">Jiahao Zhao, Cancheng Xiao, <strong>Fantao Gao</strong>, Tianxiang Nan, Jianshi Tang, Bingqian Song, Wen Jia</div>
+          <div class="pub-meta"><i>Asia and South Pacific Design Automation Conference (ASP-DAC)</i>, 2027 <span class="badge badge-pill badge-oral">Oral</span> <span class="badge badge-pill badge-role">Presented by me</span></div>
+          <div class="pub-tldr mt-1">Individually safe layers can form noise-coupled pairs on analog-CIM/digital accelerators; CLAM maps them jointly and improves accuracy-matched energy efficiency by up to 2.00&times;.</div>
+        </div>
+      </div>
+
+      <div class="row no-gutters border-bottom pub-item">
+        <div class="col-md-3 p-3">
+          <div class="pub-cover-wrap">
+            <img src="./images/teasers/esserc26_field_free_sot.png" class="pub-cover" alt="Oersted-field-assisted SOT device with a metal wire above the Co/Pt Hall dot" loading="lazy">
+            <span class="venue-tag">ESSERC 2026</span>
+          </div>
+        </div>
+        <div class="col-md-9 p-3 pl-md-0">
+          <div class="pub-title mb-1">Field-Free Switching Spin-Orbit Torque Device with Controllable Switching Polarity for Logic and Memory Applications</div>
+          <div class="pub-meta">Dingsong Jiang, Cancheng Xiao, <strong>Fantao Gao</strong>, Sirui Lu, Xuezhen Zhang, Yuhan Liang, Witold Skowroński, Tianxiang Nan</div>
+          <div class="pub-meta"><i>IEEE European Solid-State Electronics Research Conference (ESSERC)</i>, 2026 <span class="badge badge-pill badge-oral">Oral</span></div>
+          <div class="pub-tldr mt-1">The Oersted field of a current in a metal interconnect enables field-free SOT switching with programmable polarity, demonstrated in multi-logic Hall-dot devices and a 5T&ndash;4R MRAM cell with high write parallelism.</div>
+        </div>
+      </div>
+
+      <div class="row no-gutters border-bottom pub-item">
+        <div class="col-md-3 p-3">
+          <a class="pub-cover-wrap" href="https://doi.org/10.1109/EDTM65772.2026.11496985" target="_blank" rel="noopener">
+            <img src="./images/teasers/edtm26_current_shunting.png" class="pub-cover" alt="SOT-MRAM bit-cell structure, layout and lumped circuit model with the current-shunting path" loading="lazy">
+            <span class="venue-tag">EDTM 2026</span>
+          </a>
+        </div>
+        <div class="col-md-9 p-3 pl-md-0">
+          <div class="pub-title mb-1">Finite Element Modeling and Correcting of Current Shunting Effect in SOT-MTJ for Edge AI</div>
+          <div class="pub-meta">Ziwei Han&dagger;, <strong>Fantao Gao</strong>, Cancheng Xiao&dagger;, Bingqian Song, Dingsong Jiang, Maolin Sun, Tianle Sui, Tianxiang Nan</div>
+          <div class="pub-meta"><i>IEEE Electron Devices Technology and Manufacturing Conference (EDTM)</i>, 2026</div>
+          <div class="pub-tldr mt-1">Multiphysics finite-element modeling shows that current shunting skews SOT-MRAM write energy by 1.43&ndash;6.45&times;; a corrected compact model removes the error.</div>
+          <div class="pub-links small mt-1"><a href="https://doi.org/10.1109/EDTM65772.2026.11496985" target="_blank" rel="noopener">[Paper]</a></div>
+        </div>
+      </div>
+
+      <div class="row no-gutters border-bottom pub-item">
+        <div class="col-md-3 p-3">
+          <a class="pub-cover-wrap" href="https://doi.org/10.1109/ISCAS56072.2025.11043377" target="_blank" rel="noopener">
+            <img src="./images/teasers/iscas25_mtvsm_cim.png" class="pub-cover" alt="Conventional SOT-MRAM 2T1R CIM array and the three challenges MTVSM-CIM addresses" loading="lazy">
+            <span class="venue-tag">ISCAS 2025</span>
+          </a>
+        </div>
+        <div class="col-md-9 p-3 pl-md-0">
+          <div class="pub-title mb-1">MTVSM-CIM: A Magnified-TMR VC-SOT-MRAM Computing-in-Memory Macro for Edge AI</div>
+          <div class="pub-meta">Bingqian Song&dagger;, Cancheng Xiao&dagger;, <strong>Fantao Gao</strong>, Jiahao Zhao, Mengzhu Li, Ziwei Han, Jianshi Tang, Huaqiang Wu, Tianxiang Nan</div>
+          <div class="pub-meta"><i>IEEE International Symposium on Circuits and Systems (ISCAS)</i>, 2025</div>
+          <div class="pub-tldr mt-1">A weighted 2T1R VC-SOT-MRAM CIM macro with magnified TMR, redundant sub-tracks and bitwise input sparsity, reaching 105.5 TOPS/W.</div>
+          <div class="pub-links small mt-1"><a href="https://doi.org/10.1109/ISCAS56072.2025.11043377" target="_blank" rel="noopener">[Paper]</a></div>
+        </div>
+      </div>
+
+      <div class="row no-gutters border-bottom pub-item">
+        <div class="col-md-3 p-3">
+          <a class="pub-cover-wrap" href="https://doi.org/10.1016/j.aei.2023.102098" target="_blank" rel="noopener">
+            <img src="./images/teasers/aei23_bevel_gear.png" class="pub-cover" alt="Bearing-contact visualization for aviation spiral bevel gears" loading="lazy">
+            <span class="venue-tag">AEI 2023</span>
+          </a>
+        </div>
+        <div class="col-md-9 p-3 pl-md-0">
+          <div class="pub-title mb-1">Digital Visualization of Time-Varying Local Bearing Contact Recognition for Non-Orthogonal Aviation Spiral Bevel Gears</div>
+          <div class="pub-meta">Zhenyu Zhou, Jingrui Pang, <strong>Fantao Gao</strong>, Shaofan Lu, Jiuyue Zhao, Jinyuan Tang, Han Ding</div>
+          <div class="pub-meta"><i>Advanced Engineering Informatics</i>, vol. 57, 2023</div>
+          <div class="pub-tldr mt-1">Data-driven, CAD/CAM/CAE-integrated visualization of time-varying loaded contact in aviation spiral bevel gears (undergraduate research).</div>
+          <div class="pub-links small mt-1"><a href="https://doi.org/10.1016/j.aei.2023.102098" target="_blank" rel="noopener">[Paper]</a></div>
+        </div>
+      </div>
+
+      <div class="row no-gutters pub-item">
+        <div class="col-md-3 p-3">
+          <a class="pub-cover-wrap" href="https://doi.org/10.1016/j.ijmecsci.2023.108459" target="_blank" rel="noopener">
+            <img src="./images/teasers/ijms23_contact_pattern.png" class="pub-cover" alt="Contact-pattern expansion regulation for spiral bevel gears" loading="lazy">
+            <span class="venue-tag">IJMS 2023</span>
+          </a>
+        </div>
+        <div class="col-md-9 p-3 pl-md-0">
+          <div class="pub-title mb-1">Contact Pattern Expansion Regulation Model for Spiral Bevel Gear Transmission</div>
+          <div class="pub-meta">Kaibin Rong, Jian Chen, <strong>Fantao Gao</strong>, Zhenyu Zhou, Jinyuan Tang, Jiange Zhang, Han Ding</div>
+          <div class="pub-meta"><i>International Journal of Mechanical Sciences</i>, vol. 254, 2023</div>
+          <div class="pub-tldr mt-1">A contact-pattern-expansion regulation model that optimizes the loaded tooth contact of spiral bevel gears through tooth-flank deflection (undergraduate research).</div>
+          <div class="pub-links small mt-1"><a href="https://doi.org/10.1016/j.ijmecsci.2023.108459" target="_blank" rel="noopener">[Paper]</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======================================================== patents -->
+    <div class="my-3 bg-white shadow-sm rounded-xl anchor" id="patents">
+      <h3 class="card-header-bar"><i class="fas fa-certificate"></i>Patents</h3>
+      <ul class="list-unstyled patent-list px-4 py-3 mb-0">
+        <li class="mb-3">
+          <div><strong>Magnetic Random-Access Memory Cell, Information Operation Control Method Thereof, and Array</strong></div>
+          <div class="small text-muted"><span class="badge badge-pill badge-rate">Invention &middot; pending</span> T.&nbsp;Nan, D.&nbsp;Jiang, C.&nbsp;Xiao, <strong class="text-body">F.&nbsp;Gao</strong>, Y.&nbsp;Chai &middot; CN122248741A</div>
+        </li>
+        <li class="mb-3">
+          <div><strong>Method for Measuring the Oil-Film Thickness Distribution of the Spherical Valve-Plate Pair in Piston Pumps</strong></div>
+          <div class="small text-muted"><span class="badge badge-pill badge-oral">Invention &middot; granted 2024</span> C.&nbsp;Luo, P.&nbsp;Wen, <strong class="text-body">F.&nbsp;Gao</strong>, C.&nbsp;Du, S.&nbsp;Xia, Y.&nbsp;Xia &middot; ZL&nbsp;2022&nbsp;1&nbsp;1509377.0</div>
+        </li>
+        <li class="mb-3">
+          <div><strong>Fruit-Picking Manipulator and Fruit-Picking Robot</strong></div>
+          <div class="small text-muted"><span class="badge badge-pill badge-status">Utility model &middot; granted 2023</span> <strong class="text-body">F.&nbsp;Gao</strong> et&nbsp;al. (first inventor) &middot; ZL&nbsp;2023&nbsp;2&nbsp;0147224.X</div>
+        </li>
+        <li class="mb-3">
+          <div><strong>Water-Surface Debris Cleaning Device</strong></div>
+          <div class="small text-muted"><span class="badge badge-pill badge-status">Utility model &middot; granted 2023</span> <strong class="text-body">F.&nbsp;Gao</strong> et&nbsp;al. (first inventor) &middot; ZL&nbsp;2023&nbsp;2&nbsp;0752701.5</div>
+        </li>
+        <li class="mb-3">
+          <div><strong>Integrated Seeding-and-Irrigation Ecological Restoration Device</strong></div>
+          <div class="small text-muted"><span class="badge badge-pill badge-status">Utility model &middot; granted 2023</span> J.&nbsp;Pang, <strong class="text-body">F.&nbsp;Gao</strong>, et&nbsp;al. &middot; ZL&nbsp;2023&nbsp;2&nbsp;0166442.8</div>
+        </li>
+        <li>
+          <div><strong>Flexible Climbing Robot</strong></div>
+          <div class="small text-muted"><span class="badge badge-pill badge-status">Utility model &middot; granted 2023</span> J.&nbsp;Chen et&nbsp;al. (<strong class="text-body">F.&nbsp;Gao</strong>, seventh inventor) &middot; ZL&nbsp;2023&nbsp;2&nbsp;0609669.5</div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- ========================================================= honors -->
+    <div class="my-3 bg-white shadow-sm rounded-xl anchor" id="honors">
+      <h3 class="card-header-bar"><i class="fas fa-trophy"></i>Honors &amp; Awards</h3>
+      <div class="row px-3 py-3">
+        <div class="col-lg-6">
+          <div class="mx-2">
+            <div class="section-label mb-2">National &amp; Provincial</div>
+            <ul class="list-unstyled dated-list small mb-3">
+              <li class="d-flex"><div>1st Prize, Casting Process Design Contest, China University Students&rsquo; Mechanical Engineering Innovation and Creativity Competition</div><div class="ml-auto when">2023</div></li>
+              <li class="d-flex"><div>1st Prize, 10th National College Students&rsquo; Mechanical Innovation Design Competition</div><div class="ml-auto when">2022</div></li>
+              <li class="d-flex"><div>2nd Prize, 24th China Robot and Artificial Intelligence Competition</div><div class="ml-auto when">2022</div></li>
+              <li class="d-flex"><div>2nd Prize, 13th Casting Process Design Contest</div><div class="ml-auto when">2022</div></li>
+              <li class="d-flex"><div>Competition Spirit Award, 6th China Chem-E-Car Competition</div><div class="ml-auto when">2022</div></li>
+              <li class="d-flex"><div>1st Prize, 10th Hunan Provincial Mechanical Innovation Design Competition</div><div class="ml-auto when">2022</div></li>
+              <li class="d-flex"><div>2nd Prize, China Robot and Artificial Intelligence Competition, Hunan Division</div><div class="ml-auto when">2022</div></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="mx-2">
+            <div class="section-label mb-2">Tsinghua University</div>
+            <ul class="list-unstyled dated-list small mb-3">
+              <li class="d-flex"><div>Comprehensive Excellence Scholarship, First Class</div><div class="ml-auto when">2025</div></li>
+              <li class="d-flex"><div>Merit Student</div><div class="ml-auto when">2025&ndash;2026</div></li>
+              <li class="d-flex"><div>Outstanding Student Leader</div><div class="ml-auto when">2025&ndash;2026</div></li>
+            </ul>
+            <div class="section-label mb-2">Central South University</div>
+            <ul class="list-unstyled dated-list small mb-3">
+              <li class="d-flex"><div>Outstanding Graduate</div><div class="ml-auto when">2024</div></li>
+              <li class="d-flex"><div>First Prize for Outstanding Undergraduate Thesis (rank 2/526)</div><div class="ml-auto when">2024</div></li>
+              <li class="d-flex"><div>1st Prize, &ldquo;Shenghua Cup&rdquo; Academic and Technological Works Competition</div><div class="ml-auto when">2023</div></li>
+              <li class="d-flex"><div>1st and 2nd Prizes, &ldquo;Internet+&rdquo; Innovation and Entrepreneurship Competition</div><div class="ml-auto when">2022</div></li>
+              <li class="d-flex"><div>GEM Innovation Practice Team Award</div><div class="ml-auto when">2022</div></li>
+              <li class="d-flex"><div>Outstanding Student</div><div class="ml-auto when">2021&ndash;2022</div></li>
+              <li class="d-flex"><div>Academic Scholarships</div><div class="ml-auto when">2021, 2022</div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================================================== leadership -->
+    <div class="my-3 bg-white shadow-sm rounded-xl anchor" id="service">
+      <h3 class="card-header-bar"><i class="fas fa-users"></i>Leadership &amp; Service</h3>
+      <ul class="list-unstyled dated-list px-4 py-3 mb-0">
+        <li class="d-flex"><div>Class Monitor, Engineering Master&rsquo;s Special Program Class 42, Tsinghua University</div><div class="ml-auto when">2024&ndash;2025</div></li>
+        <li class="d-flex"><div>Group Leader, Life Department and International Exchange Department, Graduate Student Union of Tsinghua University</div><div class="ml-auto when">2024&ndash;2025</div></li>
+        <li class="d-flex"><div>Student Assistant, Tsinghua University Archives</div><div class="ml-auto when">2025&ndash;present</div></li>
+      </ul>
+    </div>
+
   </div>
-  <div class="col-sm-9">
-    <div class="title"><a href="https://doi.org/10.1109/AICAS69579.2026.11761794">Dual-channel-shared OFA-p-SOT-MRAM CIM Macro for High-throughput Binary Similarity Search in LLM KV-Cache Compression</a></div>
-    <div class="author"><strong>Fantao Gao&dagger;</strong>, Cancheng Xiao&dagger;, Dingsong Jiang&dagger;, Xun Tang, Jiahao Zhao, Tao Yang, Jianshi Tang, Tianxiang Nan</div>
-    <div class="periodical"><em>IEEE International Conference on Artificial Intelligence Circuits and Systems <strong>(AICAS)</strong>, 2026.</em></div>
-    <div class="desc">Reusing the read bit line as an Oersted line enables field-free switching, so one 1-ns write pulse computes 4,096 XNORs for the Hamming-distance search in hash-based KV-cache compression.</div>
-    <div class="links">
-      <a href="https://doi.org/10.1109/AICAS69579.2026.11761794" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Paper</a>
-      <strong><i class="notes">Oral Presentation</i></strong>
+</div>
+</main>
+
+<footer class="footer flex-shrink-0 border-top py-2 mt-4 bg-white small">
+  <div class="container-lg">
+    <div class="row my-3">
+      <div class="col-6 text-muted"><i>Last updated: Dec 2026</i></div>
+      <div class="col-6 text-right text-muted">
+        <a href="https://github.com/luost26/academic-homepage" target="_blank" rel="noopener"><i class="fas fa-pencil-ruler"></i> academic-homepage</a>
+      </div>
     </div>
   </div>
-</div>
-</li>
-<br />
+</footer>
 
-</ol>
-
-<h3 class="pub-group">Co-Authored Papers</h3>
-<ol class="bibliography">
-
-<li>
-<div class="pub-row">
-  <div class="col-sm-3 abbr">
-    <img src="./images/teasers/aspdac27_clam.png" class="teaser img-fluid z-depth-1" alt="Coupling-aware mapping for ACIM-digital AI accelerators" loading="lazy" />
-    <abbr class="badge">ASP-DAC</abbr>
-  </div>
-  <div class="col-sm-9">
-    <div class="title">From Isolate to Co-Deployment Risk: Coupling-Aware Mapping for ACIM-Digital AI Accelerator</div>
-    <div class="author">Jiahao Zhao, Cancheng Xiao, <strong>Fantao Gao</strong>, Tianxiang Nan, Jianshi Tang, Bingqian Song, Wen Jia</div>
-    <div class="periodical"><em>Asia and South Pacific Design Automation Conference <strong>(ASP-DAC)</strong>, 2027.</em></div>
-    <div class="desc">Individually safe layers can form noise-coupled pairs on analog-CIM/digital accelerators; CLAM maps them jointly and improves accuracy-matched energy efficiency by up to 2.00&times;.</div>
-    <div class="links">
-      <strong><i class="notes">Oral Presentation (presented by me)</i></strong>
-    </div>
-  </div>
-</div>
-</li>
-<br />
-
-<li>
-<div class="pub-row">
-  <div class="col-sm-3 abbr">
-    <img src="./images/teasers/esserc26_field_free_sot.png" class="teaser img-fluid z-depth-1" alt="Oersted-field-assisted SOT device with a metal wire above the Co/Pt Hall dot" loading="lazy" />
-    <abbr class="badge">ESSERC</abbr>
-  </div>
-  <div class="col-sm-9">
-    <div class="title">Field-Free Switching Spin-Orbit Torque Device with Controllable Switching Polarity for Logic and Memory Applications</div>
-    <div class="author">Dingsong Jiang, Cancheng Xiao, <strong>Fantao Gao</strong>, Sirui Lu, Xuezhen Zhang, Yuhan Liang, Witold Skowroński, Tianxiang Nan</div>
-    <div class="periodical"><em>IEEE European Solid-State Electronics Research Conference <strong>(ESSERC)</strong>, 2026.</em></div>
-    <div class="desc">The Oersted field of a current in a metal interconnect enables field-free SOT switching with programmable polarity, demonstrated in multi-logic Hall-dot devices and a 5T&ndash;4R MRAM cell with high write parallelism.</div>
-    <div class="links">
-      <strong><i class="notes">Oral Presentation</i></strong>
-    </div>
-  </div>
-</div>
-</li>
-<br />
-
-<li>
-<div class="pub-row">
-  <div class="col-sm-3 abbr">
-    <img src="./images/teasers/edtm26_current_shunting.png" class="teaser img-fluid z-depth-1" alt="SOT-MRAM bit-cell structure, layout and lumped circuit model with the current-shunting path" loading="lazy" />
-    <abbr class="badge">EDTM</abbr>
-  </div>
-  <div class="col-sm-9">
-    <div class="title"><a href="https://doi.org/10.1109/EDTM65772.2026.11496985">Finite Element Modeling and Correcting of Current Shunting Effect in SOT-MTJ for Edge AI</a></div>
-    <div class="author">Ziwei Han&dagger;, <strong>Fantao Gao</strong>, Cancheng Xiao&dagger;, Bingqian Song, Dingsong Jiang, Maolin Sun, Tianle Sui, Tianxiang Nan</div>
-    <div class="periodical"><em>IEEE Electron Devices Technology and Manufacturing Conference <strong>(EDTM)</strong>, 2026.</em></div>
-    <div class="desc">Multiphysics finite-element modeling shows that current shunting skews SOT-MRAM write energy by 1.43&ndash;6.45&times;; a corrected compact model removes the error.</div>
-    <div class="links">
-      <a href="https://doi.org/10.1109/EDTM65772.2026.11496985" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Paper</a>
-    </div>
-  </div>
-</div>
-</li>
-<br />
-
-<li>
-<div class="pub-row">
-  <div class="col-sm-3 abbr">
-    <img src="./images/teasers/iscas25_mtvsm_cim.png" class="teaser img-fluid z-depth-1" alt="Conventional SOT-MRAM 2T1R CIM array and the three challenges MTVSM-CIM addresses" loading="lazy" />
-    <abbr class="badge">ISCAS</abbr>
-  </div>
-  <div class="col-sm-9">
-    <div class="title"><a href="https://doi.org/10.1109/ISCAS56072.2025.11043377">MTVSM-CIM: A Magnified-TMR VC-SOT-MRAM Computing-in-Memory Macro for Edge AI</a></div>
-    <div class="author">Bingqian Song&dagger;, Cancheng Xiao&dagger;, <strong>Fantao Gao</strong>, Jiahao Zhao, Mengzhu Li, Ziwei Han, Jianshi Tang, Huaqiang Wu, Tianxiang Nan</div>
-    <div class="periodical"><em>IEEE International Symposium on Circuits and Systems <strong>(ISCAS)</strong>, 2025.</em></div>
-    <div class="desc">A weighted 2T1R VC-SOT-MRAM CIM macro with magnified TMR, redundant sub-tracks and bitwise input sparsity, reaching 105.5 TOPS/W.</div>
-    <div class="links">
-      <a href="https://doi.org/10.1109/ISCAS56072.2025.11043377" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Paper</a>
-    </div>
-  </div>
-</div>
-</li>
-<br />
-
-<li>
-<div class="pub-row">
-  <div class="col-sm-3 abbr">
-    <img src="./images/teasers/aei23_bevel_gear.png" class="teaser img-fluid z-depth-1" alt="Bearing-contact visualization for aviation spiral bevel gears" loading="lazy" />
-    <abbr class="badge">AEI</abbr>
-  </div>
-  <div class="col-sm-9">
-    <div class="title"><a href="https://doi.org/10.1016/j.aei.2023.102098">Digital Visualization of Time-Varying Local Bearing Contact Recognition for Non-Orthogonal Aviation Spiral Bevel Gears</a></div>
-    <div class="author">Zhenyu Zhou, Jingrui Pang, <strong>Fantao Gao</strong>, Shaofan Lu, Jiuyue Zhao, Jinyuan Tang, Han Ding</div>
-    <div class="periodical"><em><strong>Advanced Engineering Informatics</strong>, vol. 57, 2023.</em></div>
-    <div class="desc">Data-driven, CAD/CAM/CAE-integrated visualization of time-varying loaded contact in aviation spiral bevel gears (undergraduate research).</div>
-    <div class="links">
-      <a href="https://doi.org/10.1016/j.aei.2023.102098" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Paper</a>
-    </div>
-  </div>
-</div>
-</li>
-<br />
-
-<li>
-<div class="pub-row">
-  <div class="col-sm-3 abbr">
-    <img src="./images/teasers/ijms23_contact_pattern.png" class="teaser img-fluid z-depth-1" alt="Contact-pattern expansion regulation for spiral bevel gears" loading="lazy" />
-    <abbr class="badge">IJMS</abbr>
-  </div>
-  <div class="col-sm-9">
-    <div class="title"><a href="https://doi.org/10.1016/j.ijmecsci.2023.108459">Contact Pattern Expansion Regulation Model for Spiral Bevel Gear Transmission</a></div>
-    <div class="author">Kaibin Rong, Jian Chen, <strong>Fantao Gao</strong>, Zhenyu Zhou, Jinyuan Tang, Jiange Zhang, Han Ding</div>
-    <div class="periodical"><em><strong>International Journal of Mechanical Sciences</strong>, vol. 254, 2023.</em></div>
-    <div class="desc">A contact-pattern-expansion regulation model that optimizes the loaded tooth contact of spiral bevel gears through tooth-flank deflection (undergraduate research).</div>
-    <div class="links">
-      <a href="https://doi.org/10.1016/j.ijmecsci.2023.108459" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Paper</a>
-    </div>
-  </div>
-</div>
-</li>
-<br />
-
-</ol>
-</div>
-
-<h2 id="patents">Patents</h2>
-
-<ul>
-  <li><strong>Magnetic Random-Access Memory Cell, Information Operation Control Method Thereof, and Array.</strong> T.&nbsp;Nan, D.&nbsp;Jiang, C.&nbsp;Xiao, <strong>F.&nbsp;Gao</strong>, Y.&nbsp;Chai. CN invention patent application CN122248741A (pending).</li>
-  <li><strong>Method for Measuring the Oil-Film Thickness Distribution of the Spherical Valve-Plate Pair in Piston Pumps.</strong> C.&nbsp;Luo, P.&nbsp;Wen, <strong>F.&nbsp;Gao</strong>, C.&nbsp;Du, S.&nbsp;Xia, Y.&nbsp;Xia. CN invention patent ZL&nbsp;2022&nbsp;1&nbsp;1509377.0 (granted 2024).</li>
-  <li><strong>Fruit-Picking Manipulator and Fruit-Picking Robot.</strong> <strong>F.&nbsp;Gao</strong> et&nbsp;al. (first inventor). CN utility model patent ZL&nbsp;2023&nbsp;2&nbsp;0147224.X (granted 2023).</li>
-  <li><strong>Water-Surface Debris Cleaning Device.</strong> <strong>F.&nbsp;Gao</strong> et&nbsp;al. (first inventor). CN utility model patent ZL&nbsp;2023&nbsp;2&nbsp;0752701.5 (granted 2023).</li>
-  <li><strong>Integrated Seeding-and-Irrigation Ecological Restoration Device.</strong> J.&nbsp;Pang, <strong>F.&nbsp;Gao</strong>, et&nbsp;al. CN utility model patent ZL&nbsp;2023&nbsp;2&nbsp;0166442.8 (granted 2023).</li>
-  <li><strong>Flexible Climbing Robot.</strong> J.&nbsp;Chen et&nbsp;al. (<strong>F.&nbsp;Gao</strong>, seventh inventor). CN utility model patent ZL&nbsp;2023&nbsp;2&nbsp;0609669.5 (granted 2023).</li>
-</ul>
-
-<h2 id="experience">Experience</h2>
-
-<p class="entry"><span class="when">Mar 2026 &ndash; Sep 2026</span><education>NVIDIA</education><br>
-AI EDA Intern, VLSI Physical Design. Built an LLM agent that automates a multi-stage physical-design flow end to end (configuration, execution monitoring, log diagnosis and self-debugging), and a graph-attention-network model that predicts dynamic IR drop in minutes instead of hours to days of sign-off simulation.</p>
-
-<h2 id="education">Education</h2>
-
-<p class="entry"><span class="when">Sep 2024 &ndash; Jun 2027 (expected)</span><education>Tsinghua University</education>, School of Integrated Circuits<br>
-M.Eng. in Electronic Information (Microelectronics) &middot; GPA 3.7/4.0 (top 25%)<br>
-Advisor: Prof. Tianxiang Nan &middot; Industry co-advisor: Tao Yang (China ENFI Engineering Corp.)<br>
-Thesis: cross-layer compute-in-memory co-optimization for edge intelligence and large-model deployment in green-hydrogen production<br>
-Research: SOT-MRAM CIM macros, device&ndash;circuit co-optimization, and co-lead of a 40&nbsp;nm SOT-MRAM CIM chip tape-out</p>
-
-<p class="entry"><span class="when">Sep 2020 &ndash; Jun 2024</span><education>Central South University</education>, School of Mechanical and Electrical Engineering<br>
-B.Eng. in Mechanical Design, Manufacturing and Automation (Intelligent Manufacturing Elite Talent Program) &middot; GPA 88.64/100 (top 20%)<br>
-Undergraduate research on spiral bevel gear contact analysis with Profs. Han Ding and Jinyuan Tang (two SCI journal papers) and on robotic systems (national awards and patents)</p>
-
-<h2 id="honors">Honors &amp; Awards</h2>
-
-<ul>
-  <li><strong>National:</strong> 1st Prize, Casting Process Design Contest, China University Students&rsquo; Mechanical Engineering Innovation and Creativity Competition (2023); 1st Prize, 10th National College Students&rsquo; Mechanical Innovation Design Competition (2022); 2nd Prize, 24th China Robot and Artificial Intelligence Competition (2022); 2nd Prize, 13th Casting Process Design Contest (2022); Competition Spirit Award, 6th China Chem-E-Car Competition (2022)</li>
-  <li><strong>Provincial:</strong> 1st Prize, 10th Hunan Provincial Mechanical Innovation Design Competition (2022); 2nd Prize, China Robot and Artificial Intelligence Competition, Hunan Division (2022)</li>
-  <li><strong>Tsinghua University:</strong> Comprehensive Excellence Scholarship, First Class (2025); Merit Student (2025&ndash;2026); Outstanding Student Leader (2025&ndash;2026)</li>
-  <li><strong>Central South University:</strong> Outstanding Graduate (2024); First Prize for Outstanding Undergraduate Thesis (rank 2/526, 2024); 1st Prize, &ldquo;Shenghua Cup&rdquo; Academic and Technological Works Competition (2023); 1st and 2nd Prizes, &ldquo;Internet+&rdquo; Innovation and Entrepreneurship Competition (2022); GEM Innovation Practice Team Award (2022); Outstanding Student (2021&ndash;2022); Academic Scholarships (2021, 2022)</li>
-</ul>
-
-<h2 id="talks">Talks</h2>
-
-<ul>
-  <li>ASP-DAC 2027, Tokyo, Japan (Jan 28, 2027): two oral presentations in Session 10B, &ldquo;From Reliable Cells to Smart Memory: The Circuit-Device Frontier.&rdquo;</li>
-</ul>
-
-<h2 id="service">Leadership &amp; Service</h2>
-
-<ul>
-  <li>Class Monitor, Engineering Master&rsquo;s Special Program Class 42, Tsinghua University (2024&ndash;2025)</li>
-  <li>Group Leader, Life Department (2024&ndash;2025) and International Exchange Department (2025), Graduate Student Union of Tsinghua University</li>
-  <li>Student Assistant, Tsinghua University Archives (2025&ndash;present)</li>
-</ul>
-
-      <br>
-
-      <p><small class="site-note">Last updated December 2026. Built with the <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a> theme.</small></p>
-
-      </section>
-      <footer>
-      </footer>
-    </div>
-  </body>
+<script>
+  (function () {
+    var menu = document.getElementById("navbarResponsive");
+    var toggler = document.querySelector(".navbar-toggler");
+    toggler.addEventListener("click", function () {
+      var open = menu.classList.toggle("show");
+      toggler.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    var links = Array.prototype.slice.call(menu.querySelectorAll('.nav-link[href^="#"]'));
+    links.forEach(function (link) {
+      link.addEventListener("click", function () { menu.classList.remove("show"); });
+    });
+    if (!("IntersectionObserver" in window)) return;
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        links.forEach(function (link) {
+          link.classList.toggle("active", link.getAttribute("href") === "#" + entry.target.id);
+        });
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    links.forEach(function (link) {
+      var target = document.querySelector(link.getAttribute("href"));
+      if (target) observer.observe(target);
+    });
+  })();
+</script>
+</body>
 </html>

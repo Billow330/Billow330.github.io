@@ -1,0 +1,257 @@
+/* Site-specific adjustments on top of Bootstrap 4 and academic-homepage's global.css. */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Lato", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #24292f;
+  padding-top: 4.5rem;
+}
+
+small,
+.small {
+  font-size: 90%;
+}
+
+a {
+  color: #1565c0;
+}
+
+a:hover {
+  color: #0d47a1;
+}
+
+.navbar-brand {
+  font-size: 1.15rem;
+}
+
+.navbar-light .navbar-nav .nav-link {
+  color: #3c4650;
+}
+
+.navbar-light .navbar-nav .nav-link.active,
+.navbar-light .navbar-nav .nav-link:hover {
+  color: #1565c0;
+}
+
+.anchor {
+  scroll-margin-top: 84px;
+}
+
+.card-header-bar {
+  font-size: 1.1rem;
+  font-weight: 700;
+  padding: 0.9rem 1.25rem;
+  margin: 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.card-header-bar i {
+  color: #1565c0;
+  margin-right: 0.35rem;
+}
+
+.card-header-bar .header-note {
+  font-weight: 400;
+  font-size: 0.85rem;
+  color: #6c757d;
+  margin-left: 0.4rem;
+}
+
+/* profile card */
+.profile-photo {
+  border-radius: 0.8rem;
+}
+
+.profile-name {
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.profile-zh {
+  font-size: 1.05rem;
+  color: #6c757d;
+}
+
+.profile-links a {
+  display: inline-block;
+  font-size: 1.35rem;
+  padding: 0 0.3rem;
+  color: #1565c0;
+  transition: transform 0.15s ease-in-out;
+}
+
+.profile-links a:hover {
+  transform: scale(1.15);
+}
+
+.badge-apply {
+  background: #e8f0fe;
+  color: #174ea6;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.4em 0.9em;
+}
+
+.inline-logo {
+  width: 18px;
+  height: 18px;
+  vertical-align: -3px;
+  margin-right: 4px;
+}
+
+/* about */
+.interest-list li {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: 0.4rem;
+}
+
+.interest-list i {
+  width: 1.6rem;
+  flex: 0 0 1.6rem;
+  color: #1565c0;
+}
+
+.section-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #6c757d;
+}
+
+/* education / experience */
+.entry-logo {
+  width: 22px;
+  height: 22px;
+  margin-top: 3px;
+  margin-right: 10px;
+}
+
+.entry-title {
+  font-weight: 700;
+}
+
+/* news */
+.news-year {
+  width: 3rem;
+  flex: 0 0 3rem;
+  color: #6c757d;
+  font-weight: 700;
+}
+
+.news-month {
+  color: #6c757d;
+  font-style: italic;
+  padding-left: 1rem;
+}
+
+/* publications */
+.pub-group-label {
+  background: #f6f8fa;
+  border-bottom: 1px solid #e9ecef;
+  padding: 0.45rem 1.25rem;
+}
+
+.pub-cover-wrap {
+  position: relative;
+  display: block;
+  max-width: 360px;
+}
+
+.pub-cover {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.4rem;
+}
+
+.venue-tag {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  background: rgba(21, 101, 192, 0.94);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.5;
+  padding: 0 6px;
+  border-radius: 4px;
+}
+
+.pub-title {
+  font-size: 1.07rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #1f2328;
+}
+
+.pub-meta {
+  font-size: 0.93rem;
+}
+
+.pub-tldr {
+  font-size: 0.9rem;
+  color: #57606a;
+}
+
+.pub-links a {
+  margin-right: 0.6rem;
+}
+
+.badge-oral {
+  background: #e6f4ea;
+  color: #137333;
+}
+
+.badge-rate {
+  background: #fef7e0;
+  color: #9a6700;
+}
+
+.badge-role {
+  background: #e8f0fe;
+  color: #174ea6;
+}
+
+.badge-status {
+  background: #f1f3f4;
+  color: #3c4043;
+}
+
+.pub-item .badge,
+.patent-list .badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  vertical-align: 1px;
+}
+
+/* lists with right-aligned dates */
+.dated-list li {
+  margin-bottom: 0.35rem;
+}
+
+.when {
+  color: #6c757d;
+  font-style: italic;
+  white-space: nowrap;
+  padding-left: 1rem;
+}
+
+@media (max-width: 767.98px) {
+  .profile-photo-wrap {
+    max-width: 160px;
+    margin: 0 auto;
+  }
+
+  .profile-photo {
+    border-radius: 50%;
+  }
+}
