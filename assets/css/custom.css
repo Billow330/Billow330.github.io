@@ -1,0 +1,93 @@
+/* Small additions on top of the Minimal Light theme. */
+
+header h1 {
+  margin-bottom: 2px;
+}
+
+.zh-name {
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: #595959;
+}
+
+.pill {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: #e8f0fb;
+  color: #043361;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.pub-note {
+  font-size: 15px;
+  margin: 0 0 0.6rem;
+}
+
+.publications ol.bibliography li .abbr {
+  box-sizing: border-box;
+  flex: 0 0 235px;
+  height: auto;
+}
+
+.publications ol.bibliography li .teaser {
+  width: 200px;
+  height: 100px;
+}
+
+.publications ol.bibliography li .desc {
+  font-size: 15px;
+  line-height: 1.35;
+  color: #666;
+  margin: 3px 0 2px;
+}
+
+.pub-group {
+  font-size: 118%;
+  margin: 1.4rem 0 0.8rem;
+}
+
+.entry {
+  margin: 0 0 14px;
+}
+
+.entry .when {
+  float: right;
+  color: #888;
+}
+
+section ul li {
+  margin-bottom: 4px;
+}
+
+.site-note {
+  color: #888;
+}
+
+@media (prefers-color-scheme: dark) {
+  .zh-name {
+    color: #dadbdf;
+  }
+
+  .pill {
+    background: #2b3a55;
+    color: #cfe6ff;
+  }
+
+  .publications ol.bibliography li .desc {
+    color: #a9abb3;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .pub-row {
+    display: block;
+  }
+
+  .entry .when {
+    float: none;
+    display: block;
+  }
+}
