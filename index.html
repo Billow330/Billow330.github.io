@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fantao Gao</title>
+  <meta name="author" content="Fantao Gao">
+  <meta name="description" content="Fantao Gao is a master's student at Tsinghua University working on SOT-MRAM compute-in-memory, hardware for LLM inference, and AI for EDA.">
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+<main class="page">
+
+  <section class="bio">
+    <div class="bio-text">
+      <p class="name">Fantao Gao <span class="name-zh">高凡涛</span></p>
+      <p>
+        I am a master's student at the <a href="https://www.sic.tsinghua.edu.cn/">School of Integrated Circuits</a>,
+        <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>, advised by
+        <a href="https://nanlabthu.com/">Prof. Tianxiang Nan</a>. I work across the hardware stack for efficient AI,
+        from SOT-MRAM device modeling and compute-in-memory (CIM) circuits to architecture and design automation
+        for large-language-model (LLM) inference.
+      </p>
+      <p>
+        From March to September 2026, I was an AI EDA intern on the VLSI Physical Design team at
+        <a href="https://www.nvidia.com/">NVIDIA</a>, where I built LLM agents for physical-design flows and graph
+        neural networks for fast IR-drop prediction. I received my B.Eng. from
+        <a href="https://www.csu.edu.cn/">Central South University</a> in 2024.
+      </p>
+      <p><strong>I am applying to Ph.D. programs for Fall 2027.</strong></p>
+      <p class="bio-links">
+        <a href="mailto:gft24@mails.tsinghua.edu.cn">Email</a> &nbsp;/&nbsp;
+        <a href="cv.pdf">CV</a> &nbsp;/&nbsp;
+        <a href="https://ieeexplore.ieee.org/author/37090026219">IEEE Xplore</a> &nbsp;/&nbsp;
+        <a href="https://orcid.org/0009-0002-1495-2320">ORCID</a> &nbsp;/&nbsp;
+        <a href="https://nanlabthu.com/people/">Lab</a>
+      </p>
+    </div>
+    <div class="bio-photo">
+      <img src="images/profile.jpg" alt="Photo of Fantao Gao">
+    </div>
+  </section>
+
+  <section>
+    <div class="section-header"><h2>News</h2></div>
+    <div class="section-body">
+      <ul class="news">
+        <li><span class="date">Nov 2026</span><span>Submitted a first-author paper to DAC 2027.</span></li>
+        <li><span class="date">Sep 2026</span><span>Two papers accepted to <a href="https://www.aspdac.com/aspdac2027/">ASP-DAC 2027</a> (acceptance rate 29.5%). I will present both in Tokyo in January 2027.</span></li>
+        <li><span class="date">Sep 2026</span><span>Our <a href="https://doi.org/10.1109/AICAS69579.2026.11761794">AICAS 2026 paper</a> on an OFA-p-SOT-MRAM CIM macro for LLM KV-cache compression is out.</span></li>
+        <li><span class="date">Mar 2026</span><span>Started an AI EDA internship at NVIDIA (VLSI Physical Design).</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-header">
+      <h2>Research</h2>
+      <p>
+        I'm interested in compute-in-memory with emerging non-volatile memories (especially SOT-MRAM),
+        hardware&ndash;algorithm co-design for LLM inference, and AI for electronic design automation.
+        Papers where I am first or co-first author are <span class="highlight">highlighted</span>;
+        &dagger; denotes equal contribution. One more first-author manuscript is under double-blind review.
+      </p>
+    </div>
+
+    <div class="papers">
+
+      <div class="paper highlighted">
+        <div class="paper-media">
+          <img src="images/pub_aspdac27_cooptimization.png" alt="Spin-Hall angle and resistivity landscapes used for SOT-MRAM co-optimization">
+        </div>
+        <div class="paper-info">
+          <span class="papertitle">Device-Circuit Co-Optimization of SOT-MRAM with Accurate PPA Evaluation for Edge AI Training</span>
+          <br>
+          <div class="paper-authors">
+            <strong>Fantao Gao</strong>,
+            <span class="author">Cancheng Xiao</span>,
+            <span class="author">Kaiqi Wang</span>,
+            <span class="author">Tianle Sui</span>,
+            <span class="author">Ziwei Han</span>,
+            <span class="author">Bingqian Song</span>,
+            <span class="author">Jiahao Zhao</span>,
+            <span class="author">Jianshi Tang</span>,
+            <span class="author">Tianxiang Nan</span>
+          
+          </div>
+          <em>ASP-DAC</em>, 2027
+          <br>
+          <span class="paper-links">paper coming soon</span>
+          <p class="paper-desc">
+            A shunting-aware SOT-MTJ compact model and PPA evaluators drive device&ndash;circuit co-optimization;
+            the optimized SOT-MRAM reaches SRAM-level training throughput with 11.7&times;/18.4&times; higher
+            efficiency than RRAM/FeFET.
+          </p>
+        </div>
+      </div>
+
+      <div class="paper">
+        <div class="paper-media">
+          <div class="venue-box box-blue">ASP-DAC<span>2027</span></div>
+        </div>
+        <div class="paper-info">
+          <span class="papertitle">From Isolate to Co-Deployment Risk: Coupling-Aware Mapping for ACIM-Digital AI Accelerator</span>
+          <br>
+          <div class="paper-authors">
+            <span class="author">Jiahao Zhao</span>,
+            <span class="author">Cancheng Xiao</span>,
+            <strong>Fantao Gao</strong>,
+            <span class="author">Tianxiang Nan</span>,
+            <span class="author">Jianshi Tang</span>,
+            <span class="author">Bingqian Song</span>,
+            <span class="author">Wen Jia</span>
+          
+          </div>
+          <em>ASP-DAC</em>, 2027 &nbsp;(presented by me)
+          <p class="paper-desc">
+            Individually safe layers can form noise-coupled pairs on analog-CIM/digital accelerators; CLAM
+            maps them jointly and improves accuracy-matched energy efficiency by up to 2.00&times;.
+          </p>
+        </div>
+      </div>
+
+      <div class="paper highlighted">
+        <div class="paper-media">
+          <img src="images/pub_aicas26_ofa_sot_mram.png" alt="Dual-channel-shared OFA-p-SOT-MRAM array during parallel XNOR write and read">
+        </div>
+        <div class="paper-info">
+          <a href="https://doi.org/10.1109/AICAS69579.2026.11761794">
+            <span class="papertitle">Dual-channel-shared OFA-p-SOT-MRAM CIM Macro for High-throughput Binary Similarity Search in LLM KV-Cache Compression</span>
+          </a>
+          <br>
+          <div class="paper-authors">
+            <strong>Fantao Gao</strong>&dagger;,
+            <span class="author">Cancheng Xiao&dagger;</span>,
+            <span class="author">Dingsong Jiang&dagger;</span>,
+            <span class="author">Xun Tang</span>,
+            <span class="author">Jiahao Zhao</span>,
+            <span class="author">Tao Yang</span>,
+            <span class="author">Jianshi Tang</span>,
+            <span class="author">Tianxiang Nan</span>
+          
+          </div>
+          <em>AICAS</em>, 2026
+          <br>
+          <span class="paper-links"><a href="https://doi.org/10.1109/AICAS69579.2026.11761794">paper</a></span>
+          <p class="paper-desc">
+            Reusing the read bit line as an Oersted line enables field-free switching, so one 1-ns write pulse
+            computes 4,096 XNORs for the Hamming-distance search in hash-based KV-cache compression.
+          </p>
+        </div>
+      </div>
+
+      <div class="paper">
+        <div class="paper-media">
+          <img src="images/pub_edtm26_current_shunting.png" alt="Verilog-A SOT-MTJ model with a finite-element current-shunting correction">
+        </div>
+        <div class="paper-info">
+          <a href="https://doi.org/10.1109/EDTM65772.2026.11496985">
+            <span class="papertitle">Finite Element Modeling and Correcting of Current Shunting Effect in SOT-MTJ for Edge AI</span>
+          </a>
+          <br>
+          <div class="paper-authors">
+            <span class="author">Ziwei Han&dagger;</span>,
+            <strong>Fantao Gao</strong>,
+            <span class="author">Cancheng Xiao&dagger;</span>,
+            <span class="author">Bingqian Song</span>,
+            <span class="author">Dingsong Jiang</span>,
+            <span class="author">Maolin Sun</span>,
+            <span class="author">Tianle Sui</span>,
+            <span class="author">Tianxiang Nan</span>
+          
+          </div>
+          <em>EDTM</em>, 2026
+          <br>
+          <span class="paper-links"><a href="https://doi.org/10.1109/EDTM65772.2026.11496985">paper</a></span>
+          <p class="paper-desc">
+            Multiphysics finite-element modeling shows that current shunting skews SOT-MRAM write energy by
+            1.43&ndash;6.45&times;; a corrected compact model removes the error.
+          </p>
+        </div>
+      </div>
+
+      <div class="paper">
+        <div class="paper-media">
+          <img src="images/pub_iscas25_mtvsm_cim.png" alt="W-2T1R VC-SOT-MRAM bit-cell structure and layout">
+        </div>
+        <div class="paper-info">
+          <a href="https://doi.org/10.1109/ISCAS56072.2025.11043377">
+            <span class="papertitle">MTVSM-CIM: A Magnified-TMR VC-SOT-MRAM Computing-in-Memory Macro for Edge AI</span>
+          </a>
+          <br>
+          <div class="paper-authors">
+            <span class="author">Bingqian Song&dagger;</span>,
+            <span class="author">Cancheng Xiao&dagger;</span>,
+            <strong>Fantao Gao</strong>,
+            <span class="author">Jiahao Zhao</span>,
+            <span class="author">Mengzhu Li</span>,
+            <span class="author">Ziwei Han</span>,
+            <span class="author">Jianshi Tang</span>,
+            <span class="author">Huaqiang Wu</span>,
+            <span class="author">Tianxiang Nan</span>
+          
+          </div>
+          <em>ISCAS</em>, 2025
+          <br>
+          <span class="paper-links"><a href="https://doi.org/10.1109/ISCAS56072.2025.11043377">paper</a></span>
+          <p class="paper-desc">
+            A weighted 2T1R VC-SOT-MRAM CIM macro with magnified TMR, redundant sub-tracks and bitwise input
+            sparsity, reaching 105.5 TOPS/W.
+          </p>
+        </div>
+      </div>
+
+      <div class="paper">
+        <div class="paper-media">
+          <div class="venue-box box-green">Adv. Eng.<br>Informatics<span>2023</span></div>
+        </div>
+        <div class="paper-info">
+          <a href="https://doi.org/10.1016/j.aei.2023.102098">
+            <span class="papertitle">Digital Visualization of Time-Varying Local Bearing Contact Recognition for Non-Orthogonal Aviation Spiral Bevel Gears</span>
+          </a>
+          <br>
+          <div class="paper-authors">
+            <span class="author">Zhenyu Zhou</span>,
+            <span class="author">Jingrui Pang</span>,
+            <strong>Fantao Gao</strong>,
+            <span class="author">Shaofan Lu</span>,
+            <span class="author">Jiuyue Zhao</span>,
+            <span class="author">Jinyuan Tang</span>,
+            <span class="author">Han Ding</span>
+          
+          </div>
+          <em>Advanced Engineering Informatics</em>, 2023
+          <br>
+          <span class="paper-links"><a href="https://doi.org/10.1016/j.aei.2023.102098">paper</a></span>
+          <p class="paper-desc">
+            Data-driven, CAD/CAM/CAE-integrated visualization of time-varying loaded contact in aviation spiral
+            bevel gears (undergraduate research).
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="section-header"><h2>Experience</h2></div>
+    <div class="papers">
+
+      <div class="misc-row">
+        <div class="misc-badge"><div class="venue-box box-gray">NVIDIA<span>2026</span></div></div>
+        <div class="misc-links">
+          <span class="papertitle">AI EDA Intern, VLSI Physical Design</span>, Mar&ndash;Sep 2026
+          <br>
+          LLM agents that automate physical-design flows, and graph neural networks for fast dynamic IR-drop prediction.
+        </div>
+      </div>
+
+      <div class="misc-row">
+        <div class="misc-badge"><div class="venue-box box-blue">Tsinghua<span>2024&ndash;2027</span></div></div>
+        <div class="misc-links">
+          <span class="papertitle">M.Eng. in Electronic Information (Microelectronics)</span>, School of Integrated Circuits
+          <br>
+          Advised by Prof. Tianxiang Nan. SOT-MRAM compute-in-memory macros, device&ndash;circuit co-optimization,
+          and a 40 nm SOT-MRAM CIM chip tape-out.
+        </div>
+      </div>
+
+      <div class="misc-row">
+        <div class="misc-badge"><div class="venue-box box-green">CSU<span>2020&ndash;2024</span></div></div>
+        <div class="misc-links">
+          <span class="papertitle">B.Eng. in Intelligent Manufacturing (Elite Talent Program)</span>, Central South University
+          <br>
+          Outstanding Graduate; First Prize for Undergraduate Thesis (rank 2/526).
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="section-header"><h2>Honors &amp; Awards</h2></div>
+    <div class="section-body">
+      <ul class="honors">
+        <li>Tsinghua University First-Class Scholarship</li>
+        <li>Merit Student and Outstanding Student Leader, Tsinghua University</li>
+        <li>Outstanding Graduate and First Prize for Undergraduate Thesis (rank 2/526), Central South University</li>
+        <li>Two national 1st prizes and two national 2nd prizes in college mechanical-design and robotics competitions (2022&ndash;2023)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-header"><h2>Patents</h2></div>
+    <div class="section-body">
+      <ul class="honors">
+        <li>
+          <strong>Magnetic Random-Access Memory Cell, Information Operation Control Method Thereof, and Array</strong>.
+          T.&nbsp;Nan, D.&nbsp;Jiang, C.&nbsp;Xiao, <strong>F.&nbsp;Gao</strong>, Y.&nbsp;Chai. CN invention patent application CN122248741A (pending).
+        </li>
+        <li>
+          <strong>Method for Measuring the Oil-Film Thickness Distribution of the Spherical Valve-Plate Pair in Piston Pumps</strong>.
+          C.&nbsp;Luo, P.&nbsp;Wen, <strong>F.&nbsp;Gao</strong>, C.&nbsp;Du, S.&nbsp;Xia, Y.&nbsp;Xia. CN invention patent CN115898851B (granted 2024).
+        </li>
+        <li>Four granted CN utility-model patents on robotic and environmental devices (2023), two as first inventor.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    Website design adapted from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.
+    Last updated November 2026.
+  </footer>
+
+</main>
+</body>
+</html>
