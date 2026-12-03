@@ -63,8 +63,17 @@ a:hover {
 }
 
 /* profile card */
+.profile-photo-wrap {
+  width: min(100%, 10.25rem);
+  margin-inline: auto;
+}
+
 .profile-photo {
-  border-radius: 0.8rem;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #e0e5e9;
 }
 
 .profile-name {
@@ -160,30 +169,59 @@ a:hover {
 }
 
 .pub-cover-wrap {
-  position: relative;
   display: block;
-  max-width: 360px;
+  max-width: 21rem;
+  color: #3b4e5b;
+  text-decoration: none;
+}
+
+.pub-cover-wrap:focus-visible {
+  outline: 2px solid #1565c0;
+  outline-offset: 3px;
 }
 
 .pub-cover {
+  display: block;
   width: 100%;
-  aspect-ratio: 2 / 1;
-  object-fit: cover;
-  border: 1px solid #e5e7eb;
-  border-radius: 0.4rem;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid #dbe2e7;
+  border-radius: 0.45rem;
 }
 
 .venue-tag {
-  position: absolute;
-  top: 6px;
-  left: 6px;
-  background: rgba(21, 101, 192, 0.94);
-  color: #fff;
-  font-size: 11px;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  column-gap: 0.35rem;
+  margin-top: 0.38rem;
+  color: #31546d;
+  font-size: 0.78rem;
   font-weight: 700;
-  line-height: 1.5;
-  padding: 0 6px;
-  border-radius: 4px;
+  line-height: 1.4;
+}
+
+.figure-ref {
+  color: #536474;
+  font-weight: 400;
+}
+
+.figure-ref::before {
+  content: "· ";
+}
+
+@media (min-width: 768px) {
+  .pub-item {
+    display: grid;
+    grid-template-columns: clamp(9.5rem, 29%, 14rem) minmax(0, 1fr);
+  }
+
+  .pub-item > [class*="col-"] {
+    width: auto;
+    max-width: none;
+  }
 }
 
 .pub-title {
@@ -233,6 +271,21 @@ a:hover {
   vertical-align: 1px;
 }
 
+.patent-visuals {
+  display: grid;
+  grid-template-columns: minmax(5.5rem, 7.5rem) minmax(0, 1fr);
+  gap: 1rem;
+  align-items: center;
+}
+
+.patent-visuals img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #dbe2e7;
+  border-radius: 0.45rem;
+}
+
 /* lists with right-aligned dates */
 .dated-list li {
   margin-bottom: 0.35rem;
@@ -247,11 +300,25 @@ a:hover {
 
 @media (max-width: 767.98px) {
   .profile-photo-wrap {
-    max-width: 160px;
-    margin: 0 auto;
+    width: min(100%, 8.25rem);
   }
 
-  .profile-photo {
-    border-radius: 50%;
+  .pub-item > :first-child {
+    padding-bottom: 0 !important;
+  }
+
+  .pub-cover-wrap {
+    max-width: 18rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .patent-visuals {
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    gap: 0.65rem;
+  }
+
+  .patent-visuals .badge {
+    white-space: normal;
   }
 }
