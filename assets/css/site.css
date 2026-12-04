@@ -162,7 +162,8 @@ a:hover {
 }
 
 /* publications */
-.pub-group-label {
+.pub-group-label,
+.patent-group-label {
   background: #f6f8fa;
   border-bottom: 1px solid #e9ecef;
   padding: 0.45rem 1.25rem;
@@ -175,7 +176,8 @@ a:hover {
   text-decoration: none;
 }
 
-.pub-cover-wrap:focus-visible {
+.pub-cover-wrap:focus-visible,
+.patent-figure:focus-visible {
   outline: 2px solid #1565c0;
   outline-offset: 3px;
 }
@@ -271,19 +273,70 @@ a:hover {
   vertical-align: 1px;
 }
 
-.patent-visuals {
-  display: grid;
-  grid-template-columns: minmax(5.5rem, 7.5rem) minmax(0, 1fr);
-  gap: 1rem;
-  align-items: center;
+/* Patent figures and credits use the same reading order at every screen size. */
+.patent-list {
+  padding: 0 1.25rem;
 }
 
-.patent-visuals img {
+.patent-visuals {
+  display: grid;
+  grid-template:
+    "figure title" auto
+    "figure details" auto / clamp(7rem, 20%, 9rem) minmax(0, 1fr);
+  gap: 0.25rem 1.15rem;
+  padding: 1rem 0;
+}
+
+.patent-visuals + .patent-visuals {
+  border-top: 1px solid #e9ecef;
+}
+
+.patent-title {
+  grid-area: title;
+  align-self: end;
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.patent-figure {
+  grid-area: figure;
+  align-self: center;
+  display: block;
+  color: #536474;
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
+.patent-figure img {
   display: block;
   width: 100%;
   height: auto;
+  margin-bottom: 0.25rem;
   border: 1px solid #dbe2e7;
   border-radius: 0.45rem;
+}
+
+.patent-details {
+  grid-area: details;
+  min-width: 0;
+}
+
+.patent-details p {
+  margin: 0 0 0.25rem;
+  color: #46525c;
+  font-size: 0.93rem;
+  line-height: 1.45;
+}
+
+.patent-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.5rem;
+  margin-top: 0.25rem;
+  font-size: 0.84rem;
 }
 
 /* lists with right-aligned dates */
@@ -313,9 +366,19 @@ a:hover {
 }
 
 @media (max-width: 575.98px) {
+  .patent-list {
+    padding-inline: 1rem;
+  }
+
   .patent-visuals {
-    grid-template-columns: 5.5rem minmax(0, 1fr);
-    gap: 0.65rem;
+    grid-template:
+      "title title" auto
+      "figure details" auto / clamp(5.5rem, 27vw, 8rem) minmax(0, 1fr);
+    gap: 0.55rem 0.8rem;
+  }
+
+  .patent-figure {
+    align-self: start;
   }
 
   .patent-visuals .badge {
