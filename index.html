@@ -332,31 +332,37 @@
       <h3 class="card-header-bar" id="nvidia-projects-title"><i class="fas fa-briefcase" aria-hidden="true"></i>NVIDIA Internship Projects</h3>
       <div class="px-3 px-lg-4">
         <article class="py-3" aria-labelledby="workflow-agent-title">
-          <h4 class="h6 font-weight-bold mb-2" id="workflow-agent-title">An LLM agent for physical-design workflows</h4>
+          <h4 class="h6 font-weight-bold mb-2" id="workflow-agent-title">URF-Agent Overview</h4>
           <div class="row no-gutters">
             <div class="col-lg-5 pr-lg-3 mb-2 mb-lg-0">
-              <a class="d-inline-block mw-100" href="./images/projects/urf-agent-overview.jpg" target="_blank" rel="noopener">
+              <a class="d-inline-block mw-100" href="./images/projects/urf-agent-overview-5k.png" target="_blank" rel="noopener">
                 <figure class="mb-0">
-                  <img class="img-fluid d-block border rounded" src="./images/projects/urf-agent-overview.jpg" width="320" height="178" loading="lazy" decoding="async" alt="URF Agent workflow and interface, with configuration, chat, file preview, terminal and progress panels">
-                  <figcaption class="small mt-1">View full-size workflow overview <i class="fas fa-external-link-alt" aria-hidden="true"></i></figcaption>
+                  <img class="img-fluid d-block border rounded" src="./images/projects/urf-agent-overview-preview.webp" width="320" height="180" loading="lazy" decoding="async" alt="URF-Agent workflow alongside its annotated configuration, chat, file preview, terminal and progress panels">
+                  <figcaption class="small mt-1">View full-size URF-Agent overview <i class="fas fa-external-link-alt" aria-hidden="true"></i></figcaption>
                 </figure>
               </a>
             </div>
-            <p class="col-lg-7 mb-0">I built a conversational agent on top of an existing workflow that prepares inputs for block-level place-and-route trials. It derives run settings from the design workspace, tracks jobs, and uses logs to diagnose failures. For known configuration errors, it proposes a fix and applies it after the engineer confirms. I checked the outputs against a manual run on the same block.</p>
+            <div class="col-lg-7">
+              <p class="mb-0">I built a conversational agent on top of an existing workflow that prepares inputs for block-level place-and-route trials. It derives run settings from the design workspace, tracks jobs, and uses logs to diagnose failures. For known configuration errors, it proposes a fix and applies it after the engineer confirms. I checked the outputs against a manual run on the same block.</p>
+              <a class="small d-inline-block mt-1" href="./images/projects/urf-agent-interface-detail.webp" target="_blank" rel="noopener">Enlarge the interface screenshot <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+            </div>
           </div>
         </article>
         <article class="py-3 border-top" aria-labelledby="ir-drop-title">
-          <h4 class="h6 font-weight-bold mb-2" id="ir-drop-title">Graph learning for dynamic IR-drop screening</h4>
+          <h4 class="h6 font-weight-bold mb-2" id="ir-drop-title">IR GAT Overview</h4>
           <div class="row no-gutters">
             <div class="col-lg-5 pr-lg-3 mb-2 mb-lg-0">
-              <a class="d-inline-block mw-100" href="./images/projects/ir-drop-maps.jpg" target="_blank" rel="noopener">
+              <a class="d-inline-block mw-100" href="./images/projects/ir-gat-overview.png" target="_blank" rel="noopener">
                 <figure class="mb-0">
-                  <img class="img-fluid d-block border rounded" src="./images/projects/ir-drop-maps.jpg" width="320" height="146" loading="lazy" decoding="async" alt="Reference IR-drop map, GNN prediction and prediction error shown side by side, with a guide to MAE, Pearson correlation and PR-AUC below">
-                  <figcaption class="small mt-1">View full-size IR-drop maps <i class="fas fa-external-link-alt" aria-hidden="true"></i></figcaption>
+                  <img class="img-fluid d-block border rounded" src="./images/projects/ir-gat-overview-preview.webp" width="320" height="191" loading="lazy" decoding="async" alt="Circuit connectivity and layout feed a graph attention network that predicts cell voltage and hotspot risk; the reference, prediction and error maps are shown below">
+                  <figcaption class="small mt-1">View full-size IR GAT overview <i class="fas fa-external-link-alt" aria-hidden="true"></i></figcaption>
                 </figure>
               </a>
             </div>
-            <p class="col-lg-7 mb-0">I built graphs from circuit connectivity and layout, then trained a graph attention network to predict each cell&rsquo;s minimum transient voltage and flag potential hotspots before signoff. I compared two ways to sample the circuit for training&mdash;by physical region or by logic cone&mdash;and tested how well the model transferred to a different placement of the same logic.</p>
+            <div class="col-lg-7">
+              <p class="mb-0">I built graphs from circuit connectivity and layout, then trained a graph attention network to predict each cell&rsquo;s minimum transient voltage and flag potential hotspots before signoff. I compared two ways to sample the circuit for training&mdash;by physical region or by logic cone&mdash;and tested how well the model transferred to a different placement of the same logic.</p>
+              <a class="small d-inline-block mt-1" href="./images/projects/ir-drop-maps.jpg" target="_blank" rel="noopener">View the original result maps <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+            </div>
           </div>
         </article>
       </div>
