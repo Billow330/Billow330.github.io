@@ -273,16 +273,17 @@ a:hover {
   vertical-align: 1px;
 }
 
-/* Patent figures and credits use the same reading order at every screen size. */
+/* Keep the figure and its copy as two DOM columns for visitors with cached CSS. */
 .patent-list {
   padding: 0 1.25rem;
 }
 
 .patent-visuals {
+  --patent-thumb: 120px;
   display: grid;
   grid-template:
     "figure title" auto
-    "figure details" auto / clamp(7rem, 20%, 9rem) minmax(0, 1fr);
+    "figure details" auto / var(--patent-thumb) minmax(0, 1fr);
   gap: 0.25rem 1.15rem;
   padding: 1rem 0;
 }
@@ -300,27 +301,34 @@ a:hover {
   line-height: 1.35;
 }
 
-.patent-figure {
+.patent-visuals > a {
   grid-area: figure;
   align-self: center;
   display: block;
+  max-width: var(--patent-thumb);
   color: #536474;
   font-size: 0.78rem;
   line-height: 1.4;
 }
 
-.patent-figure img {
+.patent-visuals > a img {
   display: block;
   width: 100%;
+  max-width: var(--patent-thumb);
   height: auto;
   margin-bottom: 0.25rem;
   border: 1px solid #dbe2e7;
   border-radius: 0.45rem;
 }
 
-.patent-details {
+.patent-visuals > div,
+.patent-body {
   grid-area: details;
   min-width: 0;
+}
+
+.patent-copy {
+  display: contents;
 }
 
 .patent-details p {
@@ -352,6 +360,10 @@ a:hover {
 }
 
 @media (max-width: 767.98px) {
+  .patent-visuals {
+    --patent-thumb: 88px;
+  }
+
   .profile-photo-wrap {
     width: min(100%, 8.25rem);
   }
@@ -373,11 +385,11 @@ a:hover {
   .patent-visuals {
     grid-template:
       "title title" auto
-      "figure details" auto / clamp(5.5rem, 27vw, 8rem) minmax(0, 1fr);
+      "figure details" auto / var(--patent-thumb) minmax(0, 1fr);
     gap: 0.55rem 0.8rem;
   }
 
-  .patent-figure {
+  .patent-visuals > a {
     align-self: start;
   }
 
